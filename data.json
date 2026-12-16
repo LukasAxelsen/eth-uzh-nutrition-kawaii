@@ -182,7 +182,7 @@
      {
       "line": "Pasta",
       "dish": "Pasta Plausch",
-      "desc": "Penne | Bolognese | Tomatensauce | Basilikum Pesto | Reibkäse",
+      "desc": "Spagehtti | Bolognese | Tomatensauce | Basilikum Pesto | Reibkäse",
       "nutrition": {
        "p100": {
         "kcal": 192.2,
@@ -824,24 +824,16 @@
      },
      {
       "line": "Grill",
-      "dish": "Bacon Cheddar King",
-      "desc": "Rindsburger | Brioche Bun | Cheddar | Bacon | Smoky Relish | Steak House Pommes",
+      "dish": "Ausverkauft",
+      "desc": "Dieses Gericht ist bereits ausverkauft",
       "nutrition": {
-       "p100": {
-        "kcal": 210.3,
-        "protein": 8.0,
-        "fat": 11.0,
-        "saturated": 2.8,
-        "carbs": 19.0,
-        "sugar": 1.6,
-        "salt": 1.34
-       },
+       "p100": {},
        "total": {}
       }
      },
      {
       "line": "Green Daily",
-      "dish": "Mini Samosas",
+      "dish": "Samosas oder Frühlingsrollen",
       "desc": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
       "nutrition": {
        "p100": {
@@ -885,7 +877,7 @@
      {
       "line": "Pizza Mamma Mia",
       "dish": "Pizza Rusticana",
-      "desc": "Tomaten | Mozzarella | Austernpilze | Ricotta | Rucola | Salat oder Lemonade",
+      "desc": "Tomaten | Mozzarella | Austernpilze | Ricotta | Salat oder Lemonade",
       "nutrition": {
        "p100": {
         "kcal": 183.3,
@@ -963,8 +955,8 @@
      },
      {
       "line": "VEGAN",
-      "dish": "Erbsenprotein Burger",
-      "desc": "Sesam-Bun | Eisberg | Rotkabis | Tomaten | Apfel-BBQ Sauce | Pommes Frites",
+      "dish": "Veganer Hot-Dog",
+      "desc": "Eisberg | Rotkabis | Zwiebeln | Röstzwiebeln | BBQ Sauce | Wedges",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1159,7 +1151,7 @@
      },
      {
       "line": "5uppe",
-      "dish": "Tagessuppe",
+      "dish": "Gemüsesuppe",
       "desc": "Tagessuppe lt. Chef",
       "nutrition": {
        "p100": {
@@ -1175,7 +1167,7 @@
      },
      {
       "line": "Kaffeebar",
-      "dish": "Suppe@Octavo",
+      "dish": "Gulasch Suppe@Octavo",
       "desc": "à la Chef",
       "nutrition": {
        "p100": {},
@@ -1241,7 +1233,7 @@
      {
       "line": "PLANTS & MORE",
       "dish": "Smashed Potatoe",
-      "desc": "Rotkabis Pickles | Austernpilze | Rosenkohl | vegan Ranch",
+      "desc": "Rotkabis Pickles | Austernpilze | Rosenkohl | vegan Ranch | Haselnuss",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1258,7 +1250,7 @@
      },
      {
       "line": "WEEKLY BOWL",
-      "dish": "Kartoffelcremesuppe",
+      "dish": "Kartoffel-cremesuppe",
       "desc": "Majoran | Steinpilzen | Wienerli | Brotscheibe",
       "nutrition": {
        "p100": {},

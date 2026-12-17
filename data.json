@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "mensas": [
   {
    "id": "eth-3",
@@ -42,34 +42,34 @@
      },
      {
       "line": "DELIGHT",
-      "dish": "Ji Wah",
-      "desc": "Rindsragout | Massaman Thaicurrysauce | Jasminreis | Peperoni | Kartoffeln | Curry",
+      "dish": "Mar Jasha",
+      "desc": "Trutenragout | Tomaten | Ingwer | Cashew | Jogurt | Basmatireis | Spinat | Chili",
       "nutrition": {
        "p100": {
-        "kcal": 118.1,
-        "protein": 6.8,
-        "fat": 1.9,
-        "saturated": 0.3,
-        "carbs": 18.0,
-        "sugar": 0.7,
-        "salt": 0.82
+        "kcal": 104.2,
+        "protein": 6.3,
+        "fat": 3.4,
+        "saturated": 0.9,
+        "carbs": 12.0,
+        "sugar": 1.3,
+        "salt": 0.66
        },
        "total": {}
       }
      },
      {
       "line": "GARDEN",
-      "dish": "Gobi Sweet Sour",
-      "desc": "Blumenkohl | Koriander | Jeera Daal | Basmatireis",
+      "dish": "Korean Fried Colliflower Bun",
+      "desc": "Bao Bun | Blumenkohl | Röstzwiebel | Gochujang Mayo | Kartoffeln-Würfel",
       "nutrition": {
        "p100": {
-        "kcal": 102.1,
-        "protein": 3.4,
-        "fat": 1.7,
-        "saturated": 0.2,
-        "carbs": 17.0,
-        "sugar": 3.3,
-        "salt": 0.84
+        "kcal": 179.0,
+        "protein": 3.2,
+        "fat": 7.8,
+        "saturated": 1.5,
+        "carbs": 24.0,
+        "sugar": 4.4,
+        "salt": 0.4
        },
        "total": {}
       }
@@ -86,51 +86,51 @@
     "Lunch": [
      {
       "line": "Chefs World",
-      "dish": "Krustenbraten",
-      "desc": "Serviettenknödel | Ofen Fenchel mit Kümmel | Rande | Pimentjus",
+      "dish": "Offenes Raviolo",
+      "desc": "mit Spinat | Loup de mer | Limettenschaum | Cherry Tomaten",
       "nutrition": {
        "p100": {
-        "kcal": 88.0,
-        "protein": 6.7,
-        "fat": 3.5,
-        "saturated": 0.6,
-        "carbs": 6.9,
-        "sugar": 2.5,
-        "salt": 0.49
+        "kcal": 93.9,
+        "protein": 9.2,
+        "fat": 3.7,
+        "saturated": 1.2,
+        "carbs": 5.2,
+        "sugar": 0.5,
+        "salt": 0.61
        },
        "total": {}
       }
      },
      {
       "line": "Favorite",
-      "dish": "Fleischvogel",
-      "desc": "Kartoffelstock | Rosenkohl | Pastinake | Rahmsauce | pro. 100g",
+      "dish": "Ji Wah",
+      "desc": "Rindsragout | Massaman Thaicurrysauce | Jasminreis | Peperoni | Kartoffeln | Curry | pro 100g",
       "nutrition": {
        "p100": {
-        "kcal": 114.7,
-        "protein": 7.9,
-        "fat": 6.2,
-        "saturated": 1.6,
-        "carbs": 6.5,
-        "sugar": 2.4,
-        "salt": 1.1
+        "kcal": 120.2,
+        "protein": 7.1,
+        "fat": 1.8,
+        "saturated": 0.2,
+        "carbs": 18.0,
+        "sugar": 0.6,
+        "salt": 0.82
        },
        "total": {}
       }
      },
      {
       "line": "Vitality",
-      "dish": "Scharfe Knoblauch Ramen",
-      "desc": "Planted | Ei | Pak Choi | Chilli | Koriander",
+      "dish": "Butternut Parmigiana",
+      "desc": "Kürbis | Tomatensugo | Olivenbrot Crostini",
       "nutrition": {
        "p100": {
-        "kcal": 91.8,
-        "protein": 5.2,
-        "fat": 4.6,
-        "saturated": 0.7,
-        "carbs": 7.0,
-        "sugar": 0.3,
-        "salt": 0.81
+        "kcal": 181.2,
+        "protein": 5.4,
+        "fat": 6.7,
+        "saturated": 1.5,
+        "carbs": 24.0,
+        "sugar": 1.0,
+        "salt": 1.79
        },
        "total": {}
       }
@@ -147,34 +147,34 @@
     "Lunch": [
      {
       "line": "East",
-      "dish": "Westindisches Vindaloo",
-      "desc": "Kartoffeln | Quorn | Ananas | Tomaten | Basmatireis",
+      "dish": "Karhi Paneer",
+      "desc": "Paneer | Kartoffeln | Tomaten | gelbe Linsen | Basmatireis | Papadam",
       "nutrition": {
        "p100": {
-        "kcal": 95.8,
-        "protein": 2.9,
-        "fat": 1.3,
-        "saturated": 0.2,
-        "carbs": 26.0,
-        "sugar": 1.3,
-        "salt": 0.76
+        "kcal": 143.2,
+        "protein": 5.3,
+        "fat": 5.7,
+        "saturated": 3.1,
+        "carbs": 17.0,
+        "sugar": 1.0,
+        "salt": 0.65
        },
        "total": {}
       }
      },
      {
       "line": "West",
-      "dish": "Dorsch Knusperli",
-      "desc": "Brokkoli | Jasminreis | Remoulade | Zitrone",
+      "dish": "Köttbular",
+      "desc": "Rahmsauce | Kartoffelpüree | Preiselbeeren | Kürbis-Rosenkohlgemüse",
       "nutrition": {
        "p100": {
-        "kcal": 161.3,
-        "protein": 5.2,
-        "fat": 7.5,
-        "saturated": 0.8,
-        "carbs": 18.0,
-        "sugar": 0.4,
-        "salt": 0.94
+        "kcal": 127.4,
+        "protein": 4.6,
+        "fat": 6.6,
+        "saturated": 3.3,
+        "carbs": 12.0,
+        "sugar": 4.1,
+        "salt": 0.67
        },
        "total": {}
       }
@@ -182,7 +182,7 @@
      {
       "line": "Pasta",
       "dish": "Pasta Plausch",
-      "desc": "Spagehtti | Bolognese | Tomatensauce | Basilikum Pesto | Reibkäse",
+      "desc": "Spaghetti | Bolognese | Tomatensauce | Basilikum Pesto | Reibkäse",
       "nutrition": {
        "p100": {
         "kcal": 192.2,
@@ -208,68 +208,68 @@
     "Lunch": [
      {
       "line": "The Gardener",
-      "dish": "Schwarzpfeffer Tofu",
-      "desc": "Sojasauce | Frühlingszwiebeln | Grüne Bohnen | Basmatireis | Cashews | Koriander",
+      "dish": "Plantbased Mexico Bowl",
+      "desc": "Reis | Protaneo BBQ Hack | Kidney Bohnen | Guacamole | Tomaten-Maissalat",
       "nutrition": {
        "p100": {
-        "kcal": 145.1,
-        "protein": 5.7,
-        "fat": 6.3,
-        "saturated": 0.8,
-        "carbs": 16.0,
-        "sugar": 2.2,
-        "salt": 0.93
+        "kcal": 115.2,
+        "protein": 4.3,
+        "fat": 3.8,
+        "saturated": 0.6,
+        "carbs": 15.0,
+        "sugar": 1.5,
+        "salt": 1.45
        },
        "total": {}
       }
      },
      {
       "line": "The Chef",
-      "dish": "Kalbsbratwurst",
-      "desc": "Zwiebelsauce | Rösti | Mischgemüse",
+      "dish": "Geschnetzeltes Zürcher Art",
+      "desc": "Schweinsstreifen | Champignonsauce | Nudeln | Karotten Duo",
       "nutrition": {
        "p100": {
-        "kcal": 148.7,
-        "protein": 5.3,
-        "fat": 9.8,
-        "saturated": 2.9,
-        "carbs": 9.1,
-        "sugar": 1.2,
-        "salt": 0.9
+        "kcal": 122.8,
+        "protein": 6.0,
+        "fat": 5.0,
+        "saturated": 1.2,
+        "carbs": 12.0,
+        "sugar": 2.0,
+        "salt": 0.52
        },
        "total": {}
       }
      },
      {
       "line": "The Expert",
-      "dish": "BLT Burger",
-      "desc": "Speck | Lattich | Tomaten | Cocktailsauce | Pommes",
+      "dish": "Paniertes Schweine-schnitzel",
+      "desc": "Kartoffeln | Baumnüsse | Tomatenpesto Peperoni | Peterli | Knoblauch | Joghurt | Mayo | Gemüse",
       "nutrition": {
        "p100": {
-        "kcal": 186.4,
+        "kcal": 155.8,
         "protein": 7.4,
-        "fat": 9.1,
-        "saturated": 2.3,
-        "carbs": 18.0,
-        "sugar": 1.5,
-        "salt": 1.25
+        "fat": 9.3,
+        "saturated": 1.6,
+        "carbs": 10.0,
+        "sugar": 2.0,
+        "salt": 1.03
        },
        "total": {}
       }
      },
      {
       "line": "The Traveller",
-      "dish": "Pasta Cinque Pie",
-      "desc": "Rahm | Tomatensauce | Zwiebelstreifen | Reibkäse | Peterli | Pfeffer | Buratta | Rucola",
+      "dish": "Fried Gyoza",
+      "desc": "Hoisinsauce | Jasminreis | Wokgemüse | Schwarzem Sesam | Salat",
       "nutrition": {
        "p100": {
-        "kcal": 150.8,
-        "protein": 6.2,
-        "fat": 2.4,
-        "saturated": 1.0,
-        "carbs": 25.0,
-        "sugar": 2.5,
-        "salt": 0.51
+        "kcal": 122.8,
+        "protein": 2.0,
+        "fat": 2.0,
+        "saturated": 0.3,
+        "carbs": 24.0,
+        "sugar": 3.8,
+        "salt": 0.95
        },
        "total": {}
       }
@@ -302,86 +302,69 @@
    "meals": {
     "Lunch": [
      {
-      "line": "LOCAL",
-      "dish": "Rahmschnitzel",
-      "desc": "Schweinsschnitzel | Butternudeln | Wirz | Senfkörner | Blaumohn",
-      "nutrition": {
-       "p100": {
-        "kcal": 108.0,
-        "protein": 8.2,
-        "fat": 2.4,
-        "saturated": 1.0,
-        "carbs": 13.0,
-        "sugar": 1.5,
-        "salt": 0.66
-       },
-       "total": {}
-      }
-     },
-     {
       "line": "STREET",
-      "dish": "Catchfree®- Ocean Vibes Burger",
-      "desc": "Golden Bun | Tartarsauce | Dillgurken | Lollo Salat | Tomaten | Pommes frites",
+      "dish": "Poké Bowl",
+      "desc": "Marinierter Lachs | Teriyaki Sauce | Edamame | Mango | Karotten | Jasmin Reis | Syracha Mayo | Schwarzer Sesam",
       "nutrition": {
        "p100": {
-        "kcal": 168.5,
-        "protein": 4.3,
-        "fat": 7.6,
-        "saturated": 0.9,
-        "carbs": 19.0,
-        "sugar": 1.1,
-        "salt": 0.93
+        "kcal": 149.9,
+        "protein": 6.9,
+        "fat": 6.5,
+        "saturated": 1.0,
+        "carbs": 18.0,
+        "sugar": 2.3,
+        "salt": 0.92
        },
        "total": {}
       }
      },
      {
       "line": "VEGAN",
-      "dish": "Catchfree®- Salmon Pasta",
-      "desc": "Basilikumsauce | Penne | Salat",
+      "dish": "Coconut Sweet Potatoes",
+      "desc": "Süsskartoffeln | Peperoni | Bohnen | Pastinaken | Curry Kokosmilchsauce | Bulgur | Cashewkerne | Salat",
       "nutrition": {
        "p100": {
-        "kcal": 154.2,
-        "protein": 6.1,
-        "fat": 4.8,
-        "saturated": 0.7,
-        "carbs": 21.0,
-        "sugar": 1.0,
-        "salt": 0.68
+        "kcal": 103.5,
+        "protein": 2.9,
+        "fat": 3.2,
+        "saturated": 1.1,
+        "carbs": 15.0,
+        "sugar": 1.6,
+        "salt": 0.43
        },
        "total": {}
       }
      },
      {
       "line": "GARDEN",
-      "dish": "Plant Cevapcici auf Dürüm Tortilla",
-      "desc": "Ajvar Tzatziki | Karotten | Kabis | Djuvec Reis",
+      "dish": "Vegetable Nuggets",
+      "desc": "Randen-Dip | Frühlingskartoffeln | Erbsenstampf | Mohn",
       "nutrition": {
        "p100": {
-        "kcal": 169.7,
-        "protein": 7.9,
-        "fat": 4.5,
-        "saturated": 0.8,
-        "carbs": 23.0,
-        "sugar": 2.0,
-        "salt": 1.18
+        "kcal": 131.2,
+        "protein": 4.7,
+        "fat": 5.1,
+        "saturated": 1.2,
+        "carbs": 15.0,
+        "sugar": 2.5,
+        "salt": 0.86
        },
        "total": {}
       }
      },
      {
       "line": "HOME",
-      "dish": "Alpenkräuter Bratwurst",
-      "desc": "Honig-Senfjus | Spätzli | Mischgemüse",
+      "dish": "G' Hackets mit Hörnli",
+      "desc": "Rindhackfleisch | Reibkäse | Apfelmus | Menusalat",
       "nutrition": {
        "p100": {
-        "kcal": 154.9,
-        "protein": 6.0,
-        "fat": 7.8,
-        "saturated": 2.5,
+        "kcal": 117.4,
+        "protein": 5.3,
+        "fat": 3.3,
+        "saturated": 0.9,
         "carbs": 15.0,
-        "sugar": 1.9,
-        "salt": 1.25
+        "sugar": 2.4,
+        "salt": 0.32
        },
        "total": {}
       }
@@ -397,7 +380,7 @@
      },
      {
       "line": "TAGESSUPPE",
-      "dish": "Tagessuppe",
+      "dish": "Kartoffel-Lauch Suppe",
       "desc": "Probieren Sie unsere hausgemachte Tagessuppe!",
       "nutrition": {
        "p100": {},
@@ -407,52 +390,31 @@
     ],
     "Dinner": [
      {
-      "line": "STREET ABEND",
-      "dish": "Tagliatelle al spinachi e salmone",
-      "desc": "Vodkasauce | Lachs | Spinat | Reibkäse | Saisonsalat",
-      "nutrition": {
-       "p100": {
-        "kcal": 142.4,
-        "protein": 5.2,
-        "fat": 5.0,
-        "saturated": 1.5,
-        "carbs": 18.0,
-        "sugar": 1.3,
-        "salt": 0.34
-       },
-       "total": {}
-      }
-     },
-     {
       "line": "GARDEN ABEND",
-      "dish": "Oriental Naan",
-      "desc": "Pflanzenhack | Gurken Raita | Naan Brot | Kartoffeln | Rotkabis gepickelt",
+      "dish": "Beachten Sie unser Tagesangebot!",
+      "desc": "-",
       "nutrition": {
        "p100": {
-        "kcal": 108.5,
-        "protein": 3.1,
-        "fat": 3.8,
-        "saturated": 0.5,
-        "carbs": 14.0,
-        "sugar": 2.6,
-        "salt": 0.7
+        "kcal": 24.9,
+        "protein": 3.0,
+        "fat": 0.4,
+        "carbs": 1.9,
+        "salt": 0.83
        },
        "total": {}
       }
      },
      {
       "line": "HOME ABEND",
-      "dish": "Oriental Naan",
-      "desc": "Rindshack | Gurken Raita | Naan Brot | Kartoffeln | Rotkabis gepickelt",
+      "dish": "Beachten Sie unser Tagesangebot!",
+      "desc": "-",
       "nutrition": {
        "p100": {
-        "kcal": 123.1,
-        "protein": 3.9,
-        "fat": 4.9,
-        "saturated": 1.0,
-        "carbs": 15.0,
-        "sugar": 2.8,
-        "salt": 0.59
+        "kcal": 24.9,
+        "protein": 3.0,
+        "fat": 0.4,
+        "carbs": 1.9,
+        "salt": 0.83
        },
        "total": {}
       }
@@ -477,34 +439,34 @@
     "Lunch": [
      {
       "line": "PASTA",
-      "dish": "Gnocchi burro e salvia Combo",
-      "desc": "Kartoffelngnocchi | Salbeibutter | Reibkäse | 3dl SV Ice Tea | Mini Toblerone",
+      "dish": "Pasta \"al salame piccante\"",
+      "desc": "Krawättli | Artischocken | Oliven | Kapern | Scharfe Salami | Reibkäse",
       "nutrition": {
        "p100": {
-        "kcal": 182.8,
-        "protein": 3.3,
-        "fat": 4.4,
-        "saturated": 2.2,
-        "carbs": 31.0,
-        "sugar": 6.0,
-        "salt": 0.8
+        "kcal": 202.2,
+        "protein": 14.0,
+        "fat": 11.0,
+        "saturated": 5.5,
+        "carbs": 9.5,
+        "sugar": 1.1,
+        "salt": 1.6
        },
        "total": {}
       }
      },
      {
       "line": "AL FORNO",
-      "dish": "Pizza di manzo e aglio",
-      "desc": "Tomatensauce | Mozzarella | Rindfleisch | Knoblauch | Baby Spinat",
+      "dish": "Pizza brie, miele e fichi",
+      "desc": "Tomatensauce | Mozzarella | Brie | Honig | Feigen | Walnüsse",
       "nutrition": {
        "p100": {
-        "kcal": 180.0,
-        "protein": 12.0,
-        "fat": 5.3,
-        "saturated": 2.7,
-        "carbs": 20.0,
-        "sugar": 0.7,
-        "salt": 0.9
+        "kcal": 263.4,
+        "protein": 13.0,
+        "fat": 13.0,
+        "saturated": 5.8,
+        "carbs": 24.0,
+        "sugar": 5.2,
+        "salt": 1.1
        },
        "total": {}
       }
@@ -528,17 +490,17 @@
      },
      {
       "line": "MINESTRA",
-      "dish": "Zuppa di carote e zenzero",
-      "desc": "Karotten-Ingwersuppe | Rahm | Croutons",
+      "dish": "Zuppa di zucchine e melanzane",
+      "desc": "Zucchetti und Aubergine Suppe | Rahm | Croutons",
       "nutrition": {
        "p100": {
-        "kcal": 60.9,
-        "protein": 1.9,
-        "fat": 3.0,
-        "saturated": 1.0,
-        "carbs": 6.3,
-        "sugar": 0.7,
-        "salt": 0.8
+        "kcal": 35.4,
+        "protein": 1.7,
+        "fat": 1.5,
+        "saturated": 0.2,
+        "carbs": 3.4,
+        "sugar": 0.3,
+        "salt": 0.5
        },
        "total": {}
       }
@@ -807,43 +769,51 @@
     "Lunch": [
      {
       "line": "Fire",
-      "dish": "Kreolisches Curry",
-      "desc": "Poulet | Currysauce | Peperoni | Basmatireis | Kabis | Mango | Karotten",
+      "dish": "Gyros Stifado",
+      "desc": "Gyros Pork | Kartoffeln | Peperoni | Wurzelgemüse | Tzatziki | Pitabrot",
       "nutrition": {
        "p100": {
-        "kcal": 110.4,
-        "protein": 4.1,
-        "fat": 4.2,
-        "saturated": 2.3,
-        "carbs": 14.0,
-        "sugar": 1.8,
-        "salt": 0.85
+        "kcal": 127.2,
+        "protein": 5.5,
+        "fat": 5.8,
+        "saturated": 0.8,
+        "carbs": 12.0,
+        "sugar": 2.1,
+        "salt": 0.69
        },
        "total": {}
       }
      },
      {
       "line": "Grill",
-      "dish": "Ausverkauft",
-      "desc": "Dieses Gericht ist bereits ausverkauft",
+      "dish": "Weihnachts- Special",
+      "desc": "Kalbs - Schulterbraten | Rotweinjus | Wurzelgemüse | Lyoner Kartoffeln",
       "nutrition": {
-       "p100": {},
+       "p100": {
+        "kcal": 88.4,
+        "protein": 5.9,
+        "fat": 3.5,
+        "saturated": 0.5,
+        "carbs": 6.7,
+        "sugar": 1.6,
+        "salt": 0.58
+       },
        "total": {}
       }
      },
      {
       "line": "Green Daily",
-      "dish": "Samosas oder Frühlingsrollen",
-      "desc": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
+      "dish": "Blumenkohl Tempura",
+      "desc": "Blumenkohl | Quinoa | Kichererbsen | Kale | Curry Mango Dip | Kürbiskernen",
       "nutrition": {
        "p100": {
-        "kcal": 151.1,
-        "protein": 4.8,
-        "fat": 2.7,
-        "saturated": 0.8,
-        "carbs": 29.0,
-        "sugar": 1.1,
-        "salt": 0.81
+        "kcal": 108.5,
+        "protein": 4.4,
+        "fat": 3.8,
+        "saturated": 0.2,
+        "carbs": 13.0,
+        "sugar": 1.9,
+        "salt": 0.46
        },
        "total": {}
       }
@@ -892,35 +862,35 @@
       }
      },
      {
-      "line": "Pasta Classica",
-      "dish": "Greek Manestra",
-      "desc": "Kritharaki Teigwaren | Rindsbolognese | Reibkäse | Feta | Salat oder Lemonade",
+      "line": "Pasta Classica Vegi",
+      "dish": "Carbonara di zucchine",
+      "desc": "Fusilli Integrale | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
       "nutrition": {
        "p100": {
-        "kcal": 129.5,
-        "protein": 5.9,
-        "fat": 3.8,
-        "saturated": 1.3,
-        "carbs": 17.0,
-        "sugar": 1.8,
-        "salt": 0.59
+        "kcal": 135.0,
+        "protein": 4.8,
+        "fat": 3.9,
+        "saturated": 0.8,
+        "carbs": 19.0,
+        "sugar": 1.5,
+        "salt": 0.61
        },
        "total": {}
       }
      },
      {
       "line": "Pasta della Nonna",
-      "dish": "Tteokbokki",
-      "desc": "Koreanische Reiskuchen | Gochujang-Sauce | Frühlingszwiebeln | Sesam | Mariniertes Ei | Gurkensalat",
+      "dish": "Tortelloni Quattro Formaggi",
+      "desc": "Tortelloni | Käse | Bergkräutersauce | Twister- Kartoffeln | Speck Chips | Salat oder Lemonade",
       "nutrition": {
        "p100": {
-        "kcal": 113.0,
-        "protein": 3.3,
-        "fat": 1.1,
-        "saturated": 0.3,
-        "carbs": 22.0,
-        "sugar": 2.6,
-        "salt": 1.76
+        "kcal": 181.4,
+        "protein": 6.4,
+        "fat": 8.5,
+        "saturated": 2.4,
+        "carbs": 19.0,
+        "sugar": 1.6,
+        "salt": 1.16
        },
        "total": {}
       }
@@ -937,8 +907,8 @@
     "Lunch": [
      {
       "line": "MEATWORKS",
-      "dish": "Hörnli & Gehacktes",
-      "desc": "Rindshackfleisch | Apfelmus oder Salat",
+      "dish": "Poulet-Piccata",
+      "desc": "Tomatensauce | Risotto | Zucchetti",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -946,8 +916,8 @@
      },
      {
       "line": "VEGI",
-      "dish": "Spätzli & Pilzrahmsauce",
-      "desc": "Salat oder Homemade-Getränke",
+      "dish": "Ravioli alla Verdura",
+      "desc": "Kürbiskernen-Petersilien Pesto | Reibkäse | Salat oder Homemade-Getränk",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -955,8 +925,8 @@
      },
      {
       "line": "VEGAN",
-      "dish": "Veganer Hot-Dog",
-      "desc": "Eisberg | Rotkabis | Zwiebeln | Röstzwiebeln | BBQ Sauce | Wedges",
+      "dish": "Open Shawarma - Planted Kebap",
+      "desc": "Eisberg | Karotten | Rotkabis | Pommes Frites | Joghurt-Sauce",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -964,8 +934,8 @@
      },
      {
       "line": "SOUL FOOD",
-      "dish": "Poulet-Cordon Bleu-Greyerzer Art",
-      "desc": "Karotten | Pommes Frites | Ketchup | Zitrone",
+      "dish": "Rindskopf-Bäggli",
+      "desc": "Orangen-Lebkuchen Sauce | Kartoffel-Gratin | Broccoli",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -973,8 +943,8 @@
      },
      {
       "line": "WORLD OF ASIA",
-      "dish": "Beef-Gyudon",
-      "desc": "Jasminreis | Wok-Gemüse",
+      "dish": "Green-Pork Curry",
+      "desc": "Jasminreis | Asia Gemüse",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -982,8 +952,8 @@
      },
      {
       "line": "WORLD OF ASIA VEGI",
-      "dish": "Palak Paneer",
-      "desc": "Jasminreis | Wok-Gemüse",
+      "dish": "Fried Noodles & Gyoza",
+      "desc": "Asia-Gemüse",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1083,51 +1053,51 @@
     "Lunch": [
      {
       "line": "Eins",
-      "dish": "Pulled Beef Black Angus BBQ Burger",
-      "desc": "Pommes Frites | Coleslaw | Röstzwiebeln | Kresse | Rucola | Beilagensalat",
+      "dish": "Orientalisches Rindsragout",
+      "desc": "Ingwer | Tomaten | Peperoni | Spinat | Bulgur | Beilagensalat",
       "nutrition": {
        "p100": {
-        "kcal": 159.2,
-        "protein": 7.2,
-        "fat": 6.3,
-        "saturated": 1.4,
-        "carbs": 17.0,
-        "sugar": 3.0,
-        "salt": 1.01
+        "kcal": 115.0,
+        "protein": 6.8,
+        "fat": 3.3,
+        "saturated": 0.5,
+        "carbs": 13.0,
+        "sugar": 0.9,
+        "salt": 0.4
        },
        "total": {}
       }
      },
      {
       "line": "Zwei",
-      "dish": "Cannelloni",
-      "desc": "Rindfleisch | Tomatensauce | Käse | Beilagensalat",
+      "dish": "Schweinebratren",
+      "desc": "Bratensauce | Kräuterkartoffeln | Rotkraut | Beilagensalat",
       "nutrition": {
        "p100": {
-        "kcal": 131.2,
-        "protein": 5.7,
-        "fat": 5.5,
-        "saturated": 1.6,
-        "carbs": 14.0,
-        "sugar": 2.5,
-        "salt": 0.57
+        "kcal": 82.0,
+        "protein": 5.5,
+        "fat": 2.3,
+        "saturated": 0.3,
+        "carbs": 8.4,
+        "sugar": 2.2,
+        "salt": 0.9
        },
        "total": {}
       }
      },
      {
       "line": "Drei",
-      "dish": "Rotes Thai Curry",
-      "desc": "Bio Geräuchtem Tofu | Austernseitlingen | Litchis | Jasminreis | Beilagensalat",
+      "dish": "Krosse Schupfnudelnpfanne",
+      "desc": "Apfelschnitze | Sauerkraut | Reibkäse | Röstzwiebeln | Babyspinat | Beilagensalat",
       "nutrition": {
        "p100": {
-        "kcal": 117.8,
-        "protein": 3.6,
-        "fat": 7.2,
-        "saturated": 4.2,
-        "carbs": 10.0,
-        "sugar": 1.9,
-        "salt": 0.8
+        "kcal": 152.5,
+        "protein": 4.9,
+        "fat": 5.4,
+        "saturated": 2.1,
+        "carbs": 21.0,
+        "sugar": 5.0,
+        "salt": 0.84
        },
        "total": {}
       }
@@ -1151,7 +1121,7 @@
      },
      {
       "line": "5uppe",
-      "dish": "Gemüsesuppe",
+      "dish": "Blumenkohlsuppe",
       "desc": "Tagessuppe lt. Chef",
       "nutrition": {
        "p100": {
@@ -1186,8 +1156,8 @@
     "Lunch": [
      {
       "line": "VITAL",
-      "dish": "Gröstel",
-      "desc": "Kartoffelpfanne | Gemüse | Bohnen | Apfelschnitze | Hüttenkäse | Rührei",
+      "dish": "Soissons Bohnen Eintopf",
+      "desc": "Bohnen | gerösteten Pastinaken | Edamame | Ur Dinkel Maggiabrot",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1195,8 +1165,8 @@
      },
      {
       "line": "CLASSIC",
-      "dish": "Curry Bratwurst",
-      "desc": "Currybratwurst | Currysauce | Pommes frites | Menusalat",
+      "dish": "Zaatar Chicken",
+      "desc": "Poulet | Gewürzreis | Karotten | Auberginen | Pistazien | Sultaninen | Korianderjoghurt",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1233,7 +1203,7 @@
      {
       "line": "PLANTS & MORE",
       "dish": "Smashed Potatoe",
-      "desc": "Rotkabis Pickles | Austernpilze | Rosenkohl | vegan Ranch | Haselnuss",
+      "desc": "Rotkabis Pickles | Pilze | Rosenkohl | vegan Ranch | Haselnuss",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -1242,7 +1212,7 @@
      {
       "line": "CLASSIC FLAVOUR",
       "dish": "Gulasch Wiener Art",
-      "desc": "Schweinsragout | Voll Reis | Rosenkohl | Crème fraîche | Schnittlauch",
+      "desc": "Schweinsragout | Voll Reis | Bohnen | Crème fraîche | Schnittlauch",
       "nutrition": {
        "p100": {},
        "total": {}

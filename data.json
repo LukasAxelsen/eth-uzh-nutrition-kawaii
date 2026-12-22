@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "mensas": [
   {
    "id": "eth-9",
@@ -9,34 +9,34 @@
     "Lunch": [
      {
       "line": "GARDEN",
-      "dish": "Weihnachtsmenu",
-      "desc": "Auberginen Piccata | Pfeffersauce | Nudeln | Gemüse Bouquet",
+      "dish": "Panang Tofu Curry",
+      "desc": "Tofu | Panang Curry | Asiagemüse | Jasminreis | Bambussprossen",
       "nutrition": {
        "p100": {
-        "kcal": 126.9,
-        "protein": 4.8,
-        "fat": 4.3,
-        "saturated": 1.6,
-        "carbs": 16.0,
-        "sugar": 2.0,
-        "salt": 0.62
+        "kcal": 123.3,
+        "protein": 4.0,
+        "fat": 5.2,
+        "saturated": 2.7,
+        "carbs": 15.0,
+        "sugar": 1.0,
+        "salt": 0.98
        },
        "total": {}
       }
      },
      {
       "line": "HOME",
-      "dish": "Weihnachtsmenu",
-      "desc": "Schweinsnierstück | Pfeffersauce | Nudeln | Gemüse Bouquet",
+      "dish": "Panang Chicken Curry",
+      "desc": "Poulet | Panang Curry | Asiagemüse | Jasminreis | Bambussprossen",
       "nutrition": {
        "p100": {
         "kcal": 119.3,
-        "protein": 9.1,
-        "fat": 2.7,
-        "saturated": 1.0,
-        "carbs": 13.0,
-        "sugar": 1.5,
-        "salt": 0.64
+        "protein": 4.8,
+        "fat": 4.4,
+        "saturated": 2.5,
+        "carbs": 15.0,
+        "sugar": 0.9,
+        "salt": 0.95
        },
        "total": {}
       }
@@ -145,8 +145,8 @@
     "Lunch": [
      {
       "line": "PASTA OF THE DAY",
-      "dish": "Pasta Marroni Speck",
-      "desc": "Marroni | Specksauce | Rosmarin | Federkohl | Rotkabispikles",
+      "dish": "Pasta Riesencrevette",
+      "desc": "Riesencrevetten | Orangen-Ricottasauce | Fenchel | Orangen Baumnüsse",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -154,8 +154,8 @@
      },
      {
       "line": "PLANTS & MORE",
-      "dish": "Skandinavien Bowl",
-      "desc": "Kartoffelstock | Erbsen | Bohnen | Okaraballs | Meerrettichsauce | Preiselbeeren | Brunnenkresse",
+      "dish": "Brewbee Pad Kra Pao",
+      "desc": "Mais | Bohnen | Chili | Jasminreis | Limetten | Erdnüsse | Basilikum | Sprossen",
       "nutrition": {
        "p100": {},
        "total": {}
@@ -163,8 +163,8 @@
      },
      {
       "line": "CLASSIC FLAVOUR",
-      "dish": "Züri Style",
-      "desc": "Pouletgeschnetzeltes | Champigonrahmsauce | Rösti | Karotten",
+      "dish": "Suure Mocke",
+      "desc": "Rindsschulterbraten | kräftige Sauce | Bramata-Polenta | Rotkraut",
       "nutrition": {
        "p100": {},
        "total": {}

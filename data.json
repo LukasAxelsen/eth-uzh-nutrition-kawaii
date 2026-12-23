@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "mensas": [
   {
    "id": "eth-9",
@@ -9,34 +9,34 @@
     "Lunch": [
      {
       "line": "GARDEN",
-      "dish": "Panang Tofu Curry",
-      "desc": "Tofu | Panang Curry | Asiagemüse | Jasminreis | Bambussprossen",
+      "dish": "Quorn Schlemmer",
+      "desc": "Quorn | Rahmsauce | Gnocchi | Saison Gemüse",
       "nutrition": {
        "p100": {
-        "kcal": 123.3,
-        "protein": 4.0,
-        "fat": 5.2,
-        "saturated": 2.7,
-        "carbs": 15.0,
-        "sugar": 1.0,
-        "salt": 0.98
+        "kcal": 112.8,
+        "protein": 3.6,
+        "fat": 4.7,
+        "saturated": 0.6,
+        "carbs": 13.0,
+        "sugar": 1.5,
+        "salt": 0.8
        },
        "total": {}
       }
      },
      {
       "line": "HOME",
-      "dish": "Panang Chicken Curry",
-      "desc": "Poulet | Panang Curry | Asiagemüse | Jasminreis | Bambussprossen",
+      "dish": "Roasted Beef Moussaka",
+      "desc": "Rindfleisch | Kartoffel | Auberginen | Zucchetti | Tomaten | Bechamel | Salat",
       "nutrition": {
        "p100": {
-        "kcal": 119.3,
-        "protein": 4.8,
-        "fat": 4.4,
-        "saturated": 2.5,
-        "carbs": 15.0,
-        "sugar": 0.9,
-        "salt": 0.95
+        "kcal": 69.3,
+        "protein": 3.5,
+        "fat": 3.6,
+        "saturated": 1.1,
+        "carbs": 4.9,
+        "sugar": 2.3,
+        "salt": 0.64
        },
        "total": {}
       }
@@ -172,7 +172,7 @@
      },
      {
       "line": "WEEKLY BOWL",
-      "dish": "Kartoffelcremesuppe",
+      "dish": "Kartoffel-cremesuppe",
       "desc": "Majoran | Steinpilzen | Wienerli | Brotscheibe",
       "nutrition": {
        "p100": {},

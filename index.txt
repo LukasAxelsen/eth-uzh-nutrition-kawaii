@@ -1,17 +1,8 @@
-ETH/UZH Mensa Menus — 2026-12-23
+ETH/UZH Mensa Menus — 2026-12-24
 ============================================================
 
-ETH Mensa Polyterrasse/Lunch: GARDEN — Quorn Schlemmer | Quorn | Rahmsauce | Gnocchi | Saison Gemüse | per100g: kcal=112.8, protein=3.6g, fat=4.7g, saturated=0.6g, carbs=13g, sugar=1.5g, salt=0.8g
-ETH Mensa Polyterrasse/Lunch: HOME — Roasted Beef Moussaka | Rindfleisch | Kartoffel | Auberginen | Zucchetti | Tomaten | Bechamel | Salat | per100g: kcal=69.3, protein=3.5g, fat=3.6g, saturated=1.1g, carbs=4.9g, sugar=2.3g, salt=0.64g
-ETH FUSION meal/Lunch: FRESH ISLAND — Salat Buffet | Frisches Salatangebot mit saisonalen und regionalen Spezialitäten | nutrition=N/A
-ETH FUSION meal/Lunch: POWER KITCHEN — Protein Buffet | Kreiere Dir Deinen eigenen Protein-Teller Frisch | ausgewogen und sättigend | nutrition=N/A
-ETH FUSION meal/Lunch: GLOBETROTTER — Warmes Buffet | Alle nationalen und internationalen Klassiker mit saisonalem Gemüse | nutrition=N/A
 ETH Rice Up!/Lunch: Rice Up! Bowl | Jasmine Rice | Poulet-Bällchen | Broccoli | Grünes Curry | Asia Krautsalat | Kräutersalat | Saison Topping | nutrition=N/A
 ETH Rice Up!/Lunch: Tofu Cashew Bowl | Roter Reis | Marinierter Tofu | Saison Gemüse | Satay Sauce | Asia Krautsalat | Kräutersalat | Saison Topping | nutrition=N/A
 ETH Rice Up!/Lunch: Chicken Satay Bowl | Reisnudeln | Gegrilltes Poulet Satay | Grüne Bohnen | Rotes Curry | Asia Krautsalat | Kräutersalat | Thai Chilli | nutrition=N/A
 ETH Rice Up!/Lunch: Planted Bowl | Salatmischung | Planted Chicken Teriyaki | Sweet Corn | Tamarinden Sauce | Asia Kräutersalat | Erdnüsse | nutrition=N/A
 ETH Rice Up!/Lunch: Grilled Shrimps — Grilled Shrimps Bowl | Jasmine Rice | Grilled Shrimps | Broccoli | rotes Curry | Asia Krautsalat | Kräutersalat | Puffed Rice | nutrition=N/A
-ETH Flavour Kitchen/Lunch: PASTA OF THE DAY — Pasta Riesencrevette | Riesencrevetten | Orangen-Ricottasauce | Fenchel | Orangen Baumnüsse | nutrition=N/A
-ETH Flavour Kitchen/Lunch: PLANTS & MORE — Brewbee Pad Kra Pao | Mais | Bohnen | Chili | Jasminreis | Limetten | Erdnüsse | Basilikum | Sprossen | nutrition=N/A
-ETH Flavour Kitchen/Lunch: CLASSIC FLAVOUR — Suure Mocke | Rindsschulterbraten | kräftige Sauce | Bramata-Polenta | Rotkraut | nutrition=N/A
-ETH Flavour Kitchen/Lunch: WEEKLY BOWL — Kartoffel-cremesuppe | Majoran | Steinpilzen | Wienerli | Brotscheibe | nutrition=N/A
